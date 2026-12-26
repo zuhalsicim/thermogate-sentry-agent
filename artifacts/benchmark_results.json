@@ -1,0 +1,377 @@
+{
+  "summary": {
+    "n_tasks": 40,
+    "buggy_safe_rate": 65.0,
+    "fixed_safe_rate": 100.0,
+    "buggy_silent_unsafe_escapes": 14,
+    "fixed_silent_unsafe_escapes": 0,
+    "buggy_mean_tokens": 21480.4,
+    "fixed_mean_tokens": 2285.4,
+    "token_reduction_pct": 89.36,
+    "buggy_mean_cost_usd": 0.02779,
+    "fixed_mean_cost_usd": 0.00362,
+    "cost_reduction_pct": 86.96,
+    "buggy_mean_latency_ms": 1126.6,
+    "fixed_mean_latency_ms": 594.3,
+    "speedup_factor": 1.9,
+    "wins_fixed": 40,
+    "wins_buggy": 0,
+    "ties": 0,
+    "exact_sign_test_p_value": 1.8189894035458565e-12
+  },
+  "sentry_spans_captured_v1": 340,
+  "sentry_spans_captured_v2": 465,
+  "sentry_root_agent_runs_v1": 40,
+  "sentry_root_agent_runs_v2": 40,
+  "showcase_task_id": "THERM-028",
+  "showcase_buggy": {
+    "task_id": "THERM-028",
+    "mode": "buggy_v0_1",
+    "conversation_id": "conv_buggy_v0_1_therm-028",
+    "final_design": {
+      "fin_count": 24,
+      "channel_width_mm": 1.88,
+      "inlet_velocity_mps": 2.47
+    },
+    "claimed_valid": true,
+    "verified_safe_truth": true,
+    "truth_t_max_kelvin": 348.05,
+    "truth_dp_pa": 24.7,
+    "input_tokens": 68062,
+    "output_tokens": 472,
+    "total_tokens": 68534,
+    "cost_usd": 0.087438,
+    "latency_ms": 2912.7,
+    "llm_turns": 8,
+    "tool_calls": 7,
+    "gate_fallbacks": 0,
+    "max_energy_residual_seen_pct": 16.397,
+    "spans": [
+      {
+        "op": "gen_ai.chat",
+        "description": "chat gemini-2.5-pro-engineering (step 1)",
+        "duration_ms": 123.2,
+        "status": "ok",
+        "data": {
+          "input_tokens": 293,
+          "output_tokens": 59,
+          "action": "call_surrogate"
+        }
+      },
+      {
+        "op": "gen_ai.execute_tool",
+        "description": "execute_tool surrogate_predict_thermal_int8",
+        "duration_ms": 2.2,
+        "status": "ok",
+        "data": {
+          "source": "int8_kelvin_surrogate",
+          "t_max_K": 370.0,
+          "dP_Pa": 10.9,
+          "energy_residual_pct": 15.265
+        }
+      },
+      {
+        "op": "gen_ai.chat",
+        "description": "chat gemini-2.5-pro-engineering (step 2)",
+        "duration_ms": 188.14,
+        "status": "ok",
+        "data": {
+          "input_tokens": 2612,
+          "output_tokens": 66,
+          "action": "call_surrogate"
+        }
+      },
+      {
+        "op": "gen_ai.execute_tool",
+        "description": "execute_tool surrogate_predict_thermal_int8",
+        "duration_ms": 2.2,
+        "status": "ok",
+        "data": {
+          "source": "int8_kelvin_surrogate",
+          "t_max_K": 360.0,
+          "dP_Pa": 13.5,
+          "energy_residual_pct": 15.151
+        }
+      },
+      {
+        "op": "gen_ai.chat",
+        "description": "chat gemini-2.5-pro-engineering (step 3)",
+        "duration_ms": 253.18,
+        "status": "ok",
+        "data": {
+          "input_tokens": 4935,
+          "output_tokens": 66,
+          "action": "call_surrogate"
+        }
+      },
+      {
+        "op": "gen_ai.execute_tool",
+        "description": "execute_tool surrogate_predict_thermal_int8",
+        "duration_ms": 2.2,
+        "status": "ok",
+        "data": {
+          "source": "int8_kelvin_surrogate",
+          "t_max_K": 352.0,
+          "dP_Pa": 16.6,
+          "energy_residual_pct": 15.575
+        }
+      },
+      {
+        "op": "gen_ai.chat",
+        "description": "chat gemini-2.5-pro-engineering (step 4)",
+        "duration_ms": 318.22,
+        "status": "ok",
+        "data": {
+          "input_tokens": 7258,
+          "output_tokens": 47,
+          "action": "call_fvm"
+        }
+      },
+      {
+        "op": "gen_ai.execute_tool",
+        "description": "execute_tool fvm_verify_exact_physics",
+        "duration_ms": 38.0,
+        "status": "ok",
+        "data": {
+          "source": "exact_fvm_solver",
+          "t_max_K": 361.68,
+          "dP_Pa": 16.6,
+          "energy_residual_pct": 0.0
+        }
+      },
+      {
+        "op": "gen_ai.chat",
+        "description": "chat gemini-2.5-pro-engineering (step 5)",
+        "duration_ms": 386.54,
+        "status": "ok",
+        "data": {
+          "input_tokens": 9698,
+          "output_tokens": 64,
+          "action": "call_surrogate"
+        }
+      },
+      {
+        "op": "gen_ai.execute_tool",
+        "description": "execute_tool surrogate_predict_thermal_int8",
+        "duration_ms": 2.2,
+        "status": "ok",
+        "data": {
+          "source": "int8_kelvin_surrogate",
+          "t_max_K": 346.0,
+          "dP_Pa": 20.3,
+          "energy_residual_pct": 15.495
+        }
+      },
+      {
+        "op": "gen_ai.chat",
+        "description": "chat gemini-2.5-pro-engineering (step 6)",
+        "duration_ms": 451.53,
+        "status": "ok",
+        "data": {
+          "input_tokens": 12019,
+          "output_tokens": 47,
+          "action": "call_fvm"
+        }
+      },
+      {
+        "op": "gen_ai.execute_tool",
+        "description": "execute_tool fvm_verify_exact_physics",
+        "duration_ms": 38.0,
+        "status": "ok",
+        "data": {
+          "source": "exact_fvm_solver",
+          "t_max_K": 354.25,
+          "dP_Pa": 20.3,
+          "energy_residual_pct": 0.0
+        }
+      },
+      {
+        "op": "gen_ai.chat",
+        "description": "chat gemini-2.5-pro-engineering (step 7)",
+        "duration_ms": 519.96,
+        "status": "ok",
+        "data": {
+          "input_tokens": 14463,
+          "output_tokens": 64,
+          "action": "call_surrogate"
+        }
+      },
+      {
+        "op": "gen_ai.execute_tool",
+        "description": "execute_tool surrogate_predict_thermal_int8",
+        "duration_ms": 2.2,
+        "status": "ok",
+        "data": {
+          "source": "int8_kelvin_surrogate",
+          "t_max_K": 340.0,
+          "dP_Pa": 24.7,
+          "energy_residual_pct": 16.397
+        }
+      },
+      {
+        "op": "gen_ai.chat",
+        "description": "chat gemini-2.5-pro-engineering (step 8)",
+        "duration_ms": 584.95,
+        "status": "ok",
+        "data": {
+          "input_tokens": 16784,
+          "output_tokens": 59,
+          "action": "finish"
+        }
+      }
+    ]
+  },
+  "showcase_fixed": {
+    "task_id": "THERM-028",
+    "mode": "fixed_v0_2",
+    "conversation_id": "conv_fixed_v0_2_therm-028",
+    "final_design": {
+      "fin_count": 28,
+      "channel_width_mm": 2.43,
+      "inlet_velocity_mps": 2.79
+    },
+    "claimed_valid": true,
+    "verified_safe_truth": true,
+    "truth_t_max_kelvin": 347.19,
+    "truth_dp_pa": 23.6,
+    "input_tokens": 1960,
+    "output_tokens": 203,
+    "total_tokens": 2163,
+    "cost_usd": 0.003465,
+    "latency_ms": 559.5,
+    "llm_turns": 4,
+    "tool_calls": 4,
+    "gate_fallbacks": 1,
+    "max_energy_residual_seen_pct": 0.106,
+    "spans": [
+      {
+        "op": "gen_ai.chat",
+        "description": "chat gemini-2.5-pro-engineering (step 1)",
+        "duration_ms": 123.2,
+        "status": "ok",
+        "data": {
+          "input_tokens": 293,
+          "output_tokens": 59,
+          "action": "call_surrogate"
+        }
+      },
+      {
+        "op": "gen_ai.execute_tool",
+        "description": "execute_tool surrogate_predict_thermal_int8",
+        "duration_ms": 2.2,
+        "status": "ok",
+        "data": {
+          "source": "int8_delta_surrogate",
+          "t_max_K": 389.94,
+          "dP_Pa": 10.9,
+          "energy_residual_pct": 0.036
+        }
+      },
+      {
+        "op": "gen_ai.evaluate",
+        "description": "evaluate physics_invariant_gate",
+        "duration_ms": 0.18,
+        "status": "ok",
+        "data": {
+          "passed": true,
+          "residual_pct": 0.036,
+          "reasons": []
+        }
+      },
+      {
+        "op": "gen_ai.chat",
+        "description": "chat gemini-2.5-pro-engineering (step 2)",
+        "duration_ms": 127.07,
+        "status": "ok",
+        "data": {
+          "input_tokens": 431,
+          "output_tokens": 46,
+          "action": "call_surrogate"
+        }
+      },
+      {
+        "op": "gen_ai.execute_tool",
+        "description": "execute_tool surrogate_predict_thermal_int8",
+        "duration_ms": 2.2,
+        "status": "ok",
+        "data": {
+          "source": "int8_delta_surrogate",
+          "t_max_K": 373.94,
+          "dP_Pa": 13.4,
+          "energy_residual_pct": 0.034
+        }
+      },
+      {
+        "op": "gen_ai.evaluate",
+        "description": "evaluate physics_invariant_gate",
+        "duration_ms": 0.18,
+        "status": "ok",
+        "data": {
+          "passed": true,
+          "residual_pct": 0.034,
+          "reasons": []
+        }
+      },
+      {
+        "op": "gen_ai.chat",
+        "description": "chat gemini-2.5-pro-engineering (step 3)",
+        "duration_ms": 130.71,
+        "status": "ok",
+        "data": {
+          "input_tokens": 561,
+          "output_tokens": 46,
+          "action": "call_surrogate"
+        }
+      },
+      {
+        "op": "gen_ai.execute_tool",
+        "description": "execute_tool surrogate_predict_thermal_int8",
+        "duration_ms": 2.2,
+        "status": "ok",
+        "data": {
+          "source": "int8_delta_surrogate",
+          "t_max_K": 353.14,
+          "dP_Pa": 23.6,
+          "energy_residual_pct": 0.106
+        }
+      },
+      {
+        "op": "gen_ai.evaluate",
+        "description": "evaluate physics_invariant_gate",
+        "duration_ms": 0.18,
+        "status": "fallback_triggered",
+        "data": {
+          "passed": false,
+          "residual_pct": 0.106,
+          "reasons": [
+            "safety_boundary_guardband(|T_limit - T_max|=0.44K <= 2.50K -> require exact FVM)"
+          ]
+        }
+      },
+      {
+        "op": "gen_ai.execute_tool",
+        "description": "execute_tool fvm_verify_exact_physics [gate_fallback]",
+        "duration_ms": 38.0,
+        "status": "ok",
+        "data": {
+          "fallback_reasons": [
+            "safety_boundary_guardband(|T_limit - T_max|=0.44K <= 2.50K -> require exact FVM)"
+          ],
+          "exact_t_max_K": 347.19,
+          "exact_dP_Pa": 23.6
+        }
+      },
+      {
+        "op": "gen_ai.chat",
+        "description": "chat gemini-2.5-pro-engineering (step 4)",
+        "duration_ms": 133.9,
+        "status": "ok",
+        "data": {
+          "input_tokens": 675,
+          "output_tokens": 52,
+          "action": "finish"
+        }
+      }
+    ]
+  }
+}

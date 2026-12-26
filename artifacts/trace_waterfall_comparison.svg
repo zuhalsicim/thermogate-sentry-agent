@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="921" viewBox="0 0 960 921">
+<rect width="100%" height="100%" fill="#0F111A" rx="12"/>
+<text x="28" y="38" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700">
+Sentry Agent Tracing Waterfall Comparison — Task THERM-028
+</text>
+<text x="28" y="62" fill="#A0AEC0" font-family="Segoe UI, Inter, sans-serif" font-size="13">
+Root op: gen_ai.invoke_agent | Child ops: gen_ai.chat (purple), gen_ai.execute_tool (teal), gen_ai.evaluate (gold)
+</text>
+<rect x="20" y="82" width="920" height="34" fill="#1A1D2B" rx="6"/>
+<circle cx="38" cy="99" r="6" fill="#FF6B6B"/>
+<text x="54" y="104" fill="#FFFFFF" font-family="Consolas, monospace" font-size="13" font-weight="700">BEFORE: v0.1.0-naive-int8 (15 spans)</text>
+<text x="926" y="104" text-anchor="end" fill="#CBD5E0" font-family="Consolas, monospace" font-size="12">68,534 tokens | $0.0874 | 2913 ms | max_res=16.4%</text>
+<text x="32" y="140" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">chat gemini-2.5-pro-engineering (step 1)</text>
+<rect x="385.0" y="127" width="22.4" height="18" fill="#6C5CE7" rx="3"/>
+<text x="413.4" y="140" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">123.2ms (293 in_tok)</text>
+<text x="32" y="166" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">execute_tool surrogate_predict_thermal_int8</text>
+<rect x="407.4" y="153" width="5.0" height="18" fill="#00B894" rx="3"/>
+<text x="418.4" y="166" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">2.2ms (res=15.265%)</text>
+<text x="32" y="192" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">chat gemini-2.5-pro-engineering (step 2)</text>
+<rect x="407.8" y="179" width="34.2" height="18" fill="#6C5CE7" rx="3"/>
+<text x="448.1" y="192" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">188.1ms (2612 in_tok)</text>
+<text x="32" y="218" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">execute_tool surrogate_predict_thermal_int8</text>
+<rect x="442.1" y="205" width="5.0" height="18" fill="#00B894" rx="3"/>
+<text x="453.1" y="218" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">2.2ms (res=15.151%)</text>
+<text x="32" y="244" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">chat gemini-2.5-pro-engineering (step 3)</text>
+<rect x="442.5" y="231" width="46.1" height="18" fill="#6C5CE7" rx="3"/>
+<text x="494.5" y="244" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">253.2ms (4935 in_tok)</text>
+<text x="32" y="270" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">execute_tool surrogate_predict_thermal_int8</text>
+<rect x="488.5" y="257" width="5.0" height="18" fill="#00B894" rx="3"/>
+<text x="499.5" y="270" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">2.2ms (res=15.575%)</text>
+<text x="32" y="296" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">chat gemini-2.5-pro-engineering (step 4)</text>
+<rect x="488.9" y="283" width="57.9" height="18" fill="#6C5CE7" rx="3"/>
+<text x="552.8" y="296" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">318.2ms (7258 in_tok)</text>
+<text x="32" y="322" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">execute_tool fvm_verify_exact_physics</text>
+<rect x="546.8" y="309" width="6.9" height="18" fill="#00B894" rx="3"/>
+<text x="559.7" y="322" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">38.0ms (res=0.0%)</text>
+<text x="32" y="348" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">chat gemini-2.5-pro-engineering (step 5)</text>
+<rect x="553.7" y="335" width="70.3" height="18" fill="#6C5CE7" rx="3"/>
+<text x="630.1" y="348" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">386.5ms (9698 in_tok)</text>
+<text x="32" y="374" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">execute_tool surrogate_predict_thermal_int8</text>
+<rect x="624.1" y="361" width="5.0" height="18" fill="#00B894" rx="3"/>
+<text x="635.1" y="374" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">2.2ms (res=15.495%)</text>
+<text x="32" y="400" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">chat gemini-2.5-pro-engineering (step 6)</text>
+<rect x="624.5" y="387" width="82.2" height="18" fill="#6C5CE7" rx="3"/>
+<text x="712.6" y="400" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">451.5ms (12019 in_tok)</text>
+<text x="32" y="426" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">execute_tool fvm_verify_exact_physics</text>
+<rect x="706.6" y="413" width="6.9" height="18" fill="#00B894" rx="3"/>
+<text x="719.5" y="426" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">38.0ms (res=0.0%)</text>
+<text x="32" y="452" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">chat gemini-2.5-pro-engineering (step 7)</text>
+<rect x="713.5" y="439" width="94.6" height="18" fill="#6C5CE7" rx="3"/>
+<text x="814.2" y="452" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">520.0ms (14463 in_tok)</text>
+<text x="32" y="478" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">execute_tool surrogate_predict_thermal_int8</text>
+<rect x="808.2" y="465" width="5.0" height="18" fill="#00B894" rx="3"/>
+<text x="819.2" y="478" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">2.2ms (res=16.397%)</text>
+<text x="32" y="504" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">chat gemini-2.5-pro-engineering (step 8)</text>
+<rect x="808.6" y="491" width="106.4" height="18" fill="#6C5CE7" rx="3"/>
+<text x="820.0" y="504" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">585.0ms (16784 in_tok)</text>
+<rect x="20" y="530" width="920" height="34" fill="#1A1D2B" rx="6"/>
+<circle cx="38" cy="547" r="6" fill="#00B894"/>
+<text x="54" y="552" fill="#FFFFFF" font-family="Consolas, monospace" font-size="13" font-weight="700">AFTER:  v0.2.0-verify-before-spend (11 spans)</text>
+<text x="926" y="552" text-anchor="end" fill="#CBD5E0" font-family="Consolas, monospace" font-size="12">2,163 tokens | $0.0035 | 560 ms | verified_safe=True</text>
+<text x="32" y="588" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">chat gemini-2.5-pro-engineering (step 1)</text>
+<rect x="385.0" y="575" width="22.4" height="18" fill="#6C5CE7" rx="3"/>
+<text x="413.4" y="588" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">123.2ms (293 in_tok)</text>
+<text x="32" y="614" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">execute_tool surrogate_predict_thermal_int8</text>
+<rect x="407.4" y="601" width="5.0" height="18" fill="#00B894" rx="3"/>
+<text x="418.4" y="614" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">2.2ms (res=0.036%)</text>
+<text x="32" y="640" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">evaluate physics_invariant_gate</text>
+<rect x="407.8" y="627" width="5.0" height="18" fill="#FDCB6E" rx="3"/>
+<text x="418.8" y="640" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">0.2ms (gate res=0.036%)</text>
+<text x="32" y="666" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">chat gemini-2.5-pro-engineering (step 2)</text>
+<rect x="407.9" y="653" width="23.1" height="18" fill="#6C5CE7" rx="3"/>
+<text x="437.0" y="666" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">127.1ms (431 in_tok)</text>
+<text x="32" y="692" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">execute_tool surrogate_predict_thermal_int8</text>
+<rect x="431.0" y="679" width="5.0" height="18" fill="#00B894" rx="3"/>
+<text x="442.0" y="692" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">2.2ms (res=0.034%)</text>
+<text x="32" y="718" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">evaluate physics_invariant_gate</text>
+<rect x="431.4" y="705" width="5.0" height="18" fill="#FDCB6E" rx="3"/>
+<text x="442.4" y="718" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">0.2ms (gate res=0.034%)</text>
+<text x="32" y="744" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">chat gemini-2.5-pro-engineering (step 3)</text>
+<rect x="431.4" y="731" width="23.8" height="18" fill="#6C5CE7" rx="3"/>
+<text x="461.2" y="744" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">130.7ms (561 in_tok)</text>
+<text x="32" y="770" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">execute_tool surrogate_predict_thermal_int8</text>
+<rect x="455.2" y="757" width="5.0" height="18" fill="#00B894" rx="3"/>
+<text x="466.2" y="770" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">2.2ms (res=0.106%)</text>
+<text x="32" y="796" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">evaluate physics_invariant_gate</text>
+<rect x="455.6" y="783" width="5.0" height="18" fill="#E17055" rx="3"/>
+<text x="466.6" y="796" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">0.2ms (gate res=0.106%)</text>
+<text x="32" y="822" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">execute_tool fvm_verify_exact_physics [gate_fa</text>
+<rect x="455.6" y="809" width="6.9" height="18" fill="#00B894" rx="3"/>
+<text x="468.5" y="822" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">38.0ms</text>
+<text x="32" y="848" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11.5">chat gemini-2.5-pro-engineering (step 4)</text>
+<rect x="462.5" y="835" width="24.4" height="18" fill="#6C5CE7" rx="3"/>
+<text x="492.9" y="848" fill="#A0AEC0" font-family="Consolas, monospace" font-size="10.5">133.9ms (675 in_tok)</text>
+</svg>
